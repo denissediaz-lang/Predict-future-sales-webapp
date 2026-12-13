@@ -3,7 +3,7 @@
 Web app en Streamlit para el equipo de negocio:
 
 - **Dashboard:** analítica de las ventas históricas de las tiendas. Funciona sin el API.
-- **Predicción:** estima las ventas mensuales (`item_cnt_month`) de una o varias combinaciones tienda-producto. Usa el [API de predicción](https://github.com/denissediaz-lang/predict_future_sales_api), que debe estar corriendo.
+- **Predicción:** estima las ventas mensuales (`item_cnt_month`) de una o varias combinaciones tienda-producto. Usa el [API de predicción](https://github.com/denissediaz-lang/Predict-future-sales-api), que debe estar corriendo.
 
 La web app **no carga el modelo**: solo lo usa a través del API. Los datos y el modelo vienen del repositorio de investigación [Predict-future-sales](https://github.com/denissediaz-lang/Predict-future-sales) (Proyectos #1 y #2).
 
@@ -14,6 +14,7 @@ Proyecto #3 del curso Product Development, Maestría en Business Intelligence y 
 Requiere Python 3.11. Con conda:
 
 ```bash
+git clone https://github.com/denissediaz-lang/Predict-future-sales-webapp.git predict_future_sales_webapp
 conda create -n future_sales_webapp python=3.11 -y
 conda activate future_sales_webapp
 cd predict_future_sales_webapp
@@ -21,9 +22,11 @@ pip install -r requirements.txt
 streamlit run app.py                 # http://localhost:8501
 ```
 
-Para la Predicción, el API debe estar corriendo, en otra terminal:
+Para la Predicción, el API ([Predict-future-sales-api](https://github.com/denissediaz-lang/Predict-future-sales-api)) debe estar corriendo, en otra terminal:
 
 ```bash
+git clone https://github.com/denissediaz-lang/Predict-future-sales-api.git predict_future_sales_api
+conda activate future_sales_api
 cd predict_future_sales_api
 uvicorn app.main:app --reload        # http://127.0.0.1:8000
 ```
