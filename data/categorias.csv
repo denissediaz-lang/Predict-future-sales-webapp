@@ -1,0 +1,85 @@
+item_category_id,nombre,nombre_original,familia
+0,PC - Auriculares/Audífonos,PC - Гарнитуры/Наушники,PC (audífonos)
+1,Accesorios - PS2,Аксессуары - PS2,Accesorios
+2,Accesorios - PS3,Аксессуары - PS3,Accesorios
+3,Accesorios - PS4,Аксессуары - PS4,Accesorios
+4,Accesorios - PSP,Аксессуары - PSP,Accesorios
+5,Accesorios - PSVita,Аксессуары - PSVita,Accesorios
+6,Accesorios - XBOX 360,Аксессуары - XBOX 360,Accesorios
+7,Accesorios - XBOX ONE,Аксессуары - XBOX ONE,Accesorios
+8,Boletos (digital),Билеты (Цифра),Boletos (digital)
+9,Envío de productos,Доставка товара,Envío de productos
+10,Consolas - PS2,Игровые консоли - PS2,Consolas
+11,Consolas - PS3,Игровые консоли - PS3,Consolas
+12,Consolas - PS4,Игровые консоли - PS4,Consolas
+13,Consolas - PSP,Игровые консоли - PSP,Consolas
+14,Consolas - PSVita,Игровые консоли - PSVita,Consolas
+15,Consolas - XBOX 360,Игровые консоли - XBOX 360,Consolas
+16,Consolas - XBOX ONE,Игровые консоли - XBOX ONE,Consolas
+17,Consolas - Otras,Игровые консоли - Прочие,Consolas
+18,Juegos - PS2,Игры - PS2,Juegos (consola)
+19,Juegos - PS3,Игры - PS3,Juegos (consola)
+20,Juegos - PS4,Игры - PS4,Juegos (consola)
+21,Juegos - PSP,Игры - PSP,Juegos (consola)
+22,Juegos - PSVita,Игры - PSVita,Juegos (consola)
+23,Juegos - XBOX 360,Игры - XBOX 360,Juegos (consola)
+24,Juegos - XBOX ONE,Игры - XBOX ONE,Juegos (consola)
+25,Juegos - Accesorios para juegos,Игры - Аксессуары для игр,Juegos (consola)
+26,Juegos Android - Digital,Игры Android - Цифра,Juegos Android
+27,Juegos MAC - Digital,Игры MAC - Цифра,Juegos MAC
+28,Juegos PC - Ediciones adicionales,Игры PC - Дополнительные издания,Juegos PC
+29,Juegos PC - Ediciones de colección,Игры PC - Коллекционные издания,Juegos PC
+30,Juegos PC - Ediciones estándar,Игры PC - Стандартные издания,Juegos PC
+31,Juegos PC - Digital,Игры PC - Цифра,Juegos PC
+32,"Tarjetas de pago (cine, música, juegos)","Карты оплаты (Кино, Музыка, Игры)","Tarjetas de pago (cine, música, juegos)"
+33,Tarjetas de pago - Live!,Карты оплаты - Live!,Tarjetas de pago
+34,Tarjetas de pago - Live! (digital),Карты оплаты - Live! (Цифра),Tarjetas de pago
+35,Tarjetas de pago - PSN,Карты оплаты - PSN,Tarjetas de pago
+36,Tarjetas de pago - Windows (digital),Карты оплаты - Windows (Цифра),Tarjetas de pago
+37,Cine - Blu-Ray,Кино - Blu-Ray,Cine
+38,Cine - Blu-Ray 3D,Кино - Blu-Ray 3D,Cine
+39,Cine - Blu-Ray 4K,Кино - Blu-Ray 4K,Cine
+40,Cine - DVD,Кино - DVD,Cine
+41,Cine - De colección,Кино - Коллекционное,Cine
+42,"Libros - Artbooks, enciclopedias","Книги - Артбуки, энциклопедии",Libros
+43,Libros - Audiolibros,Книги - Аудиокниги,Libros
+44,Libros - Audiolibros (digital),Книги - Аудиокниги (Цифра),Libros
+45,Libros - Audiolibros 1C,Книги - Аудиокниги 1С,Libros
+46,Libros - Literatura de negocios,Книги - Бизнес литература,Libros
+47,"Libros - Cómics, manga","Книги - Комиксы, манга",Libros
+48,Libros - Literatura de computación,Книги - Компьютерная литература,Libros
+49,Libros - Materiales metodológicos 1C,Книги - Методические материалы 1С,Libros
+50,Libros - Postales,Книги - Открытки,Libros
+51,Libros - Divulgación,Книги - Познавательная литература,Libros
+52,Libros - Guías de viaje,Книги - Путеводители,Libros
+53,Libros - Ficción,Книги - Художественная литература,Libros
+54,Libros - Digital,Книги - Цифра,Libros
+55,Música - CD de producción local,Музыка - CD локального производства,Música
+56,Música - CD de producción original (de marca),Музыка - CD фирменного производства,Música
+57,Música - MP3,Музыка - MP3,Música
+58,Música - Vinilo,Музыка - Винил,Música
+59,Música - Video musical,Музыка - Музыкальное видео,Música
+60,Música - Ediciones de regalo,Музыка - Подарочные издания,Música
+61,Regalos - Artículos de marca (merchandising),Подарки - Атрибутика,Regalos
+62,"Regalos - Gadgets, robots, deporte","Подарки - Гаджеты, роботы, спорт",Regalos
+63,Regalos - Peluches,Подарки - Мягкие игрушки,Regalos
+64,Regalos - Juegos de mesa,Подарки - Настольные игры,Regalos
+65,Regalos - Juegos de mesa (compactos),Подарки - Настольные игры (компактные),Regalos
+66,"Regalos - Postales, calcomanías","Подарки - Открытки, наклейки",Regalos
+67,Regalos - Juegos educativos,Подарки - Развитие,Regalos
+68,"Regalos - Certificados, servicios","Подарки - Сертификаты, услуги",Regalos
+69,Regalos - Souvenirs,Подарки - Сувениры,Regalos
+70,Regalos - Souvenirs (colgantes),Подарки - Сувениры (в навеску),Regalos
+71,"Regalos - Bolsas, álbumes, alfombrillas de ratón","Подарки - Сумки, Альбомы, Коврики д/мыши",Regalos
+72,Regalos - Figuras,Подарки - Фигурки,Regalos
+73,Programas - 1C:Enterprise 8,Программы - 1С:Предприятие 8,Programas
+74,Programas - MAC (digital),Программы - MAC (Цифра),Programas
+75,Programas - Hogar y oficina,Программы - Для дома и офиса,Programas
+76,Programas - Hogar y oficina (digital),Программы - Для дома и офиса (Цифра),Programas
+77,Programas - Educativos,Программы - Обучающие,Programas
+78,Programas - Educativos (digital),Программы - Обучающие (Цифра),Programas
+79,Servicio,Служебные,Servicio
+80,Servicio - Boletos,Служебные - Билеты,Servicio
+81,Medios vírgenes (spindle),Чистые носители (шпиль),Medios vírgenes (spindle)
+82,Medios vírgenes (unidad),Чистые носители (штучные),Medios vírgenes (unidad)
+83,Baterías,Элементы питания,Baterías

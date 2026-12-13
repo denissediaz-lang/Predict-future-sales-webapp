@@ -1,0 +1,58 @@
+shop_id,nombre,nombre_original,ciudad
+2,"Adygea CC ""Mega""","Адыгея ТЦ ""Мега""",Adygea
+3,"Balashikha CCE ""Oktyabr-Kinomir""","Балашиха ТРК ""Октябрь-Киномир""",Balashikha
+4,"Volzhski CC ""Volga Mall""","Волжский ТЦ ""Волга Молл""",Volzhski
+5,"Vologda CCE ""Marmelad""","Вологда ТРЦ ""Мармелад""",Vologda
+6,"Vorónezh (Plekhanovskaya, 13)","Воронеж (Плехановская, 13)",Vorónezh
+7,"Vorónezh CCE ""Maksimir""","Воронеж ТРЦ ""Максимир""",Vorónezh
+8,"Vorónezh CCE City-Park ""Grad""","Воронеж ТРЦ Сити-Парк ""Град""",Vorónezh
+9,Venta itinerante,Выездная Торговля,Sin ciudad (itinerante/en línea)
+10,Zhukovski calle Chkalova 39m?,Жуковский ул. Чкалова 39м?,Zhukovski
+12,Tienda en línea ChS,Интернет-магазин ЧС,Sin ciudad (itinerante/en línea)
+13,"Kazán CC ""Bekhetle""","Казань ТЦ ""Бехетле""",Kazán
+14,"Kazán CC ""ParkHouse"" II","Казань ТЦ ""ПаркХаус"" II",Kazán
+15,"Kaluga CCE ""XXI Vek""","Калуга ТРЦ ""XXI век""",Kaluga
+16,"Kolomna CC ""Rio""","Коломна ТЦ ""Рио""",Kolomna
+17,"Krasnoyarsk CC ""Vzletka Plaza""","Красноярск ТЦ ""Взлетка Плаза""",Krasnoyarsk
+18,"Krasnoyarsk CC ""Iyun""","Красноярск ТЦ ""Июнь""",Krasnoyarsk
+19,"Kursk CC ""Pushkinsky""","Курск ТЦ ""Пушкинский""",Kursk
+20,"Moscú ""Liquidación""","Москва ""Распродажа""",Moscú
+21,"Moscú CCE multifuncional ""Afi Mall""","Москва МТРЦ ""Афи Молл""",Moscú
+22,Moscú Tienda C21,Москва Магазин С21,Moscú
+23,"Moscú CC ""Budenovsky"" (pabellón A2)","Москва ТК ""Буденовский"" (пав.А2)",Moscú
+24,"Moscú CC ""Budenovsky"" (pabellón K7)","Москва ТК ""Буденовский"" (пав.К7)",Moscú
+25,"Moscú CCE ""Atrium""","Москва ТРК ""Атриум""",Moscú
+26,"Moscú CC ""Areal"" (Belyaevo)","Москва ТЦ ""Ареал"" (Беляево)",Moscú
+27,"Moscú CC ""MEGA Belaya Dacha II""","Москва ТЦ ""МЕГА Белая Дача II""",Moscú
+28,"Moscú CC ""MEGA Tyoply Stan"" II","Москва ТЦ ""МЕГА Теплый Стан"" II",Moscú
+29,"Moscú CC ""Novy Vek"" (Novokosino)","Москва ТЦ ""Новый век"" (Новокосино)",Moscú
+30,"Moscú CC ""Perlovsky""","Москва ТЦ ""Перловский""",Moscú
+31,"Moscú CC ""Semyonovsky""","Москва ТЦ ""Семеновский""",Moscú
+32,"Moscú CC ""Serebryany Dom""","Москва ТЦ ""Серебряный Дом""",Moscú
+33,"Mytishchi CCE ""XL-3""","Мытищи ТРК ""XL-3""",Mytishchi
+34,"Nizhni Nóvgorod CCE ""RIO""","Н.Новгород ТРЦ ""РИО""",Nizhni Nóvgorod
+35,"Nizhni Nóvgorod CCE ""Fantastika""","Н.Новгород ТРЦ ""Фантастика""",Nizhni Nóvgorod
+36,"Novosibirsk CCE ""Galereya Novosibirsk""","Новосибирск ТРЦ ""Галерея Новосибирск""",Novosibirsk
+37,"Novosibirsk CC ""Mega""","Новосибирск ТЦ ""Мега""",Novosibirsk
+38,"Omsk CC ""Mega""","Омск ТЦ ""Мега""",Omsk
+39,"Rostov del Don CCE ""Megatsentr Gorizont""","РостовНаДону ТРК ""Мегацентр Горизонт""",Rostov del Don
+40,"Rostov del Don CCE ""Megatsentr Gorizont"" Isla","РостовНаДону ТРК ""Мегацентр Горизонт"" Островной",Rostov del Don
+41,"Rostov del Don CC ""Mega""","РостовНаДону ТЦ ""Мега""",Rostov del Don
+42,"San Petersburgo CC ""Nevsky Tsentr""","СПб ТК ""Невский Центр""",San Petersburgo
+43,"San Petersburgo CC ""Sennaya""","СПб ТК ""Сенная""",San Petersburgo
+44,"Samara CC ""Melodiya""","Самара ТЦ ""Мелодия""",Samara
+45,"Samara CC ""ParkHouse""","Самара ТЦ ""ПаркХаус""",Samara
+46,"Sergiev Posad CC ""7Ya""","Сергиев Посад ТЦ ""7Я""",Sergiev Posad
+47,"Surgut CCE ""City Mall""","Сургут ТРЦ ""Сити Молл""",Surgut
+48,"Tomsk CCE ""Izumrudny Gorod""","Томск ТРЦ ""Изумрудный Город""",Tomsk
+49,"Tiumén CCE ""Kristall""","Тюмень ТРЦ ""Кристалл""",Tiumén
+50,"Tiumén CC ""Goodwin""","Тюмень ТЦ ""Гудвин""",Tiumén
+51,"Tiumén CC ""Zeleny Bereg""","Тюмень ТЦ ""Зеленый Берег""",Tiumén
+52,"Ufá CC ""Tsentralny""","Уфа ТК ""Центральный""",Ufá
+53,"Ufá CC ""Semya"" 2","Уфа ТЦ ""Семья"" 2",Ufá
+54,"Jimki CC ""Mega""","Химки ТЦ ""Мега""",Jimki
+55,Almacén digital 1C-Online,Цифровой склад 1С-Онлайн,Sin ciudad (itinerante/en línea)
+56,"Chéjov CCE ""Karnaval""","Чехов ТРЦ ""Карнавал""",Chéjov
+57,"Yakutsk Ordzhonikidze, 56","Якутск Орджоникидзе, 56",Yakutsk
+58,"Yakutsk CC ""Tsentralny""","Якутск ТЦ ""Центральный""",Yakutsk
+59,"Yaroslavl CC ""Altair""","Ярославль ТЦ ""Альтаир""",Yaroslavl
