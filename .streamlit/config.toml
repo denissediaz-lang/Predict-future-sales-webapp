@@ -1,0 +1,22 @@
+# Tema claro y oscuro de la web app (paleta sobria en azul)
+# El usuario cambia de tema en el menú ⋮ > Settings.
+
+[server]
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[theme.light]
+primaryColor = "#257de0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f5f8"
+textColor = "#191919"
+borderColor = "#dde1e6"
+
+[theme.dark]
+primaryColor = "#338ced"
+backgroundColor = "#191919"
+secondaryBackgroundColor = "#242628"
+textColor = "#efefef"
+borderColor = "#3a3d40"
