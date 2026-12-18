@@ -7,7 +7,7 @@ Web app en Streamlit para el equipo de negocio:
 
 La web app **no carga el modelo**: solo lo usa a través del API. Los datos y el modelo vienen del repositorio de investigación [Predict-future-sales](https://github.com/denissediaz-lang/Predict-future-sales) (Proyectos #1 y #2).
 
-Proyecto #3 del curso Product Development, Maestría en Business Intelligence y Analytics, Universidad Galileo. Equipo: Denisse Diaz, Cindy Raxjal y Bernard Zúñiga.
+Proyecto #3 del curso Product Development, Maestría en Business Intelligence y Analytics, Universidad Galileo. Equipo: Denisse Gabriela Díaz Constanza - 25000924 Cyndi Marjorie Nohemy Raxjal Pirir - 14003771 Bernard Alexander Zúñiga Dávila - 25005389
 
 ## Cómo ejecutarla
 
